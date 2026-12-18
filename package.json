@@ -1,0 +1,23 @@
+{
+  "name": "taskflow",
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "bullmq": "^5.34.0",
+    "cron-parser": "^4.9.0",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "pg": "^8.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "pdfkit": "^0.16.0",
+    "sharp": "^0.33.5"
+  }
+}
